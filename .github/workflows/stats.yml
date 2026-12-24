@@ -41,7 +41,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate Streak Stats
-        uses: zients/github-readme-streak-stats@v2
+        uses: DenverCoder1/github-readme-streak-stats@v1
         with:
           options: user=FarrukhGul&theme=tokyonight&hide_border=true&background=0D1117&ring=6AD3F5&fire=6AD3F5&currStreakLabel=6AD3F5&disable_animations=true
           path: profile/streak.svg
